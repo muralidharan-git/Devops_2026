@@ -1,0 +1,69 @@
+Devops
+
+Linux (we will be logged in as ubuntu[user name])
+
+whoami : to know who is logged in.
+
+mkdir : create new directory
+	syntax : mkdir -p directory_name
+	ex : mkdir -p dir1 (it will create directory int the current directory path)
+
+mkdir -p : checks whether there is already a directory with same name , if not it will create a new directory
+
+mkdir -p /home/ubuntu/dir1/directory_name : it will create a directory in the place /home/ubuntu/dir1
+
+ls : it lists directory and files in the current path 
+
+ls /home/ubuntu/dir1 : 
+
+pwd : present working directory (it shows current working directory)
+
+cd : to change directory
+	syntax : cd path_of_the_directory 
+	ex : cd /home/ubuntu/dir1
+
+cd .. : to come out of current directory
+
+touch : to create an empty file
+	ex : touch file1 (it will create in the current directory)
+
+touch  /home/ubuntu/dir1/file2 : to create an empty file in the path /home/ubuntu/dir1
+
+ls -l : it will display files/directory in long list
+
+ls -lt : recently created/modified files will be displayed at the top
+
+ls -lrt : recently created/modified files will be displayed at bottom
+
+ls -a : it will display all hidden and normal files 
+
+vi : used to add contents to the file
+
+	vi file_name -> press i -> it will move to the insert mode -> add some contents 
+
+press escape to come out of the insert mode
+
+:wq! - to save and quit forcefully
+
+:wq - to save and quit
+
+:q! - quit forcefully
+
+:w - it will save the contents
+
+cat file_name : it will display the content of the file
+
+cp : it is used to copy file or directory from source to destination
+	syntax : cp file/folder destination_path
+	ex : cp /home/ubuntu/file1 /home/ubuntu/dir2 -> it will copy the 'file1' from /home/ubuntu to the destination path /home/ubuntu/dir2
+
+cp -r : it will copy the directory ('r' stands for recursive)
+	ex : cp -r /home/ubuntu/dir1 /home/ubuntu/dir2 -> it will copy the directory 'dir1' /home/ubuntu to /home/ubuntu/dir2
+
+mv : it is used to rename the file/directory and also used to move the file/directory from source to destination
+	ex: mv file1 file2 -> it will rename the file1 to file2
+	
+	mv dir1 /home/ubuntu/dir2  -> it will move the directory dir1 from current location to /home/ubuntu/dir2 destination
+	
+
+	
