@@ -1,0 +1,32 @@
+test3.revision
+
+port numbers
+
+ssh  22
+scp  22
+telnet  23
+http  80
+https  443
+DNS  53
+
+to start a service --> sudo systemctl start servicename
+to stop a service --> sudo systemctl stop servicename  (or) to stop is forcefully we use kill command
+to check the status of the service --> sudo systemctl status servicename
+
+to zip files --> tar -xvf zipfile_name
+to unzip files --> tar -cvf filename.tar
+
+how to pass arguments to script : you can pass the arguments along with the sh or ./ command separated by spaces. we can read 1st argument by using $1,
+2nd argument by using $2 and so on..
+
+$0 --> it will display the script name
+$# --> it will display total no.of arguments passed to the script
+$* --> all arguments stored in string format
+$@ --> all arguments stored in array format
+$$ --> process id of the current running process
+$! --> process id of last command went into background
+$? --> it is used to check status of last command went into background. it will display 0 if the command was success. it will display non-zero value if the commad failed.
+
+conditional statements : if, if-else, nested ifs, while, while read
+
+free command is used to check the ram space.

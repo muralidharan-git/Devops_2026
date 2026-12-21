@@ -1,0 +1,64 @@
+adduser username 
+
+useradd -d /home/username -m username
+
+passwd username 
+
+passwd -d username
+
+cat etc/passwd | wc - l : to display the no of users
+
+ssh username@ip.address (create a public key using ssh keygen command and copy the key from .pub file under ssh folder. Then go to server 2, paste the key in authorized_keys file under .ssh folder, then come back to server and run the command ssh username@servername )
+
+to change the default permission of a file or directory we use umask command . by default the values of file is 666 and directory is 777
+
+to install any package_manager : sudo apt install package_manager
+to remove                      : sudo apt remove package_manager
+
+netstat -tulnp : t - tcp, u - udp, l - listening, n - no of ports, p - process. it used to check all the ports numbers used in the server
+
+netstat -at : to check all tcp ports.
+netstat -a  : to check all listening and open (used) ports
+netstat -au : to check all the udp ports.
+netstat -l : to check all the listening ports
+
+scp: it is used to copy the files/directory from one server to other server. if there is a network issue, it starts copying from the beginning
+	scp filename usernmae@server_name:path	
+
+rsync : same as scp but it starts copying files from where it was stopped during network issue.
+
+soft and hard link : both are used to create a shortcut for the file. if you make any changes in the original file it will reflect in the links. when you delete the original file the soft link does not work but the hard link still works as it points to the inode of the file.
+	
+	soft : ln -s filename linkname
+	hard : ln filename linkname
+
+ps -ef : to list the running process in the background (with more detailed output)
+ps : it will display process of current user
+ps -e : it will display process within the sever
+ps -u username : it will display the process started by specific user
+
+ps -ef | grep -i process_name : to display specific process
+
+kill -9 processname/processid 
+
+lsof : to list the open files
+lsof -p process_id : to list all files used by specific process
+lsof -i -u username : to list all files used by specific user
+
+uptime : is used to display the load average and from when the server is up and running. it displays load average for 1,5,15 min respectively
+	uptime
+
+ping servername/ip to check whether the system is up and running
+
+top and htop to display the cpu usage and to check if the server is running slow
+
+curl : is used to display, download, upload the content of the url to a file
+	curl www.google.com
+	curl -o file4 google.com --> to download
+
+how to check the file path of a command : using whereis 
+
+to run the script or command in background : ls &
+
+date command is used to display the current date and time
+
